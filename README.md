@@ -1,4 +1,4 @@
-# Nikee-Sales-Performance-Analysis
+# Nike-Sales-Performance-Analysis-1
 
 This project uses Nike sales data from Kaggle.
 
